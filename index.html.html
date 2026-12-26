@@ -1,0 +1,155 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Veylora Studio</title>
+<meta name="claude:search" content="Website for Veylora Studio, a dark cinematic AI-powered creative agency. Visitors browse services, a demo portfolio and pricing packages, and write a project inquiry.">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.png"><link rel="icon" href="icon.png">
+<meta name="theme-color" content="#080910"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="AI storytelling, video editing, YouTube thumbnail and graphic design by Veylora Studio.">
+<meta property="og:title" content="Veylora Studio"><meta property="og:description" content="Turning Ideas Into Extraordinary Digital Experiences.">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#080910;--bg2:#111321;--v:#8B5CF6;--c:#06B6D4;--t:#fff;--m:#A1A1AA;--l:#ffffff1a;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--t);font:300 16px/1.6 Manrope,system-ui,sans-serif}
+a{color:inherit;text-decoration:none}main,header,footer{max-width:1160px;margin:auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;padding-block:16px;border-bottom:1px solid var(--l)}
+.logo{display:flex;gap:10px;align-items:center;font-weight:700;margin-right:auto}
+nav{display:flex;flex-wrap:wrap;gap:18px;color:var(--m)}nav a[aria-current]{color:var(--t)}
+.b{display:inline-block;border:1px solid var(--l);border-radius:40px;padding:10px 22px;background:#ffffff0a;color:var(--t);font:500 15px Manrope,system-ui,sans-serif;cursor:pointer;transition:.2s}
+.b:hover,.b.on{border-color:var(--c);background:#8b5cf633}
+h1,h2,h3{font-weight:500;line-height:1.15}h1{font-size:clamp(46px,9vw,108px);font-weight:300;letter-spacing:-.02em}
+h2{font-size:clamp(28px,4vw,46px);margin-bottom:28px}p,li{color:var(--m)}section{padding:56px 0}
+.hero{display:grid;grid-template-columns:1.6fr 1fr;gap:28px;align-items:center;min-height:540px;background:radial-gradient(circle at 62% 45%,#8b5cf655,transparent 36%),radial-gradient(circle at 76% 70%,#06b6d433,transparent 30%)}
+.hero h2{font-size:21px;margin:18px 0 10px}.row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+.g{background:#111321cc;border:1px solid var(--l);border-radius:14px;padding:24px;backdrop-filter:blur(14px)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}.g h3{margin-bottom:10px}ul{padding-left:18px}.g .b{margin-top:16px}
+.art{aspect-ratio:16/10;border-radius:10px;margin-bottom:14px;display:grid;place-items:center;font-size:34px;font-weight:700;background:linear-gradient(var(--a),#8B5CF6,#111321 55%,#06B6D4)}
+button.g{text-align:left;color:var(--t);font:inherit;cursor:pointer}button.g:hover{border-color:var(--v)}
+ol{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:16px}ol li{border-top:2px solid var(--v);padding-top:12px;color:var(--t)}
+input,select,textarea{width:100%;padding:12px;margin:4px 0 14px;background:var(--bg);color:var(--t);border:1px solid var(--l);border-radius:8px;font:inherit}
+dialog{margin:auto;width:min(900px,94vw);background:var(--bg2);color:var(--t);border:1px solid var(--l);border-radius:14px;padding:24px}dialog::backdrop{background:#000d}
+footer{border-top:1px solid var(--l);padding-block:28px;color:var(--m)}:focus-visible{outline:2px solid var(--c)}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:40px 0}}
+h1{background:linear-gradient(100deg,#fff 20%,#c4b5fd 45%,#f472b6 70%,#fbbf24);-webkit-background-clip:text;background-clip:text;color:transparent}
+body{background:radial-gradient(circle at 10% 8%,#ec489933,transparent 30%),radial-gradient(circle at 92% 30%,#3b82f633,transparent 32%),radial-gradient(circle at 15% 75%,#10b98122,transparent 30%),var(--bg);background-attachment:fixed}
+.b.on{background:linear-gradient(100deg,#7c3aed,#db2777);border-color:transparent}
+.grid>.g{border-top:3px solid #8b5cf6;transition:transform .25s,box-shadow .25s}.grid>.g:nth-child(3n+2){border-top-color:#ec4899}.grid>.g:nth-child(3n){border-top-color:#06b6d4}
+.grid>.g:hover{transform:perspective(800px) rotateX(3deg) translateY(-6px);box-shadow:0 18px 40px #8b5cf644}
+.hero>.g{animation:float 6s ease-in-out infinite;box-shadow:0 30px 70px #ec489944}@keyframes float{50%{transform:translateY(-12px)}}
+@media(prefers-reduced-motion:reduce){.hero>.g{animation:none}.grid>.g:hover{transform:none}}
+img,video{max-width:100%;height:auto}.grid{grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr))}h1,h2,h3{overflow-wrap:break-word}
+@media(min-width:1600px){body{font-size:18px}main,header,footer{max-width:1400px}}
+@media(max-width:1000px){.hero{grid-template-columns:1fr;min-height:0;padding:40px 0}}
+@media(max-width:600px){nav{order:3;width:100%;gap:4px 16px}nav a{padding:6px 0}header>.b{padding:8px 14px;font-size:13px}main,header,footer{padding-left:16px;padding-right:16px}section{padding:40px 0}.g{padding:18px}.row .b{flex:1 1 100%;text-align:center}body{background-attachment:scroll}}
+/* light rendering for low-end devices */
+.g{backdrop-filter:none}body{background-attachment:scroll}.hero>.g{animation:none}section{content-visibility:auto;contain-intrinsic-size:auto 600px}
+.b,nav a{touch-action:manipulation}nav a{display:inline-block;padding:8px 0}
+@media(hover:none){.grid>.g:hover{transform:none;box-shadow:none}}
+header select{width:auto;margin:0;padding:8px}
+</style></head><body>
+<header><a class="logo" href="#home"><svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 4h8l6 17-4 8z" fill="#8B5CF6"/><path d="M30 4h-8l-6 17-4 8h8z" fill="#06B6D4"/></svg>VEYLORA STUDIO</a><nav id="nav"></nav><select id="lang" aria-label="Language"></select><a class="b" href="#contact">Let’s Work Together</a></header>
+<main id="app"></main>
+<footer><b>VEYLORA STUDIO</b><p>Turning Ideas Into Extraordinary Digital Experiences.</p><p id="soc"></p></footer>
+<dialog id="dlg"></dialog>
+<script>
+// EDIT: your real contact details and links. Empty ones stay hidden.
+const CONFIG={email:'strangerman2098@gmail.com',whatsapp:'',Instagram:'',TikTok:'',YouTube:'',tawk:''}; // tawk: 'propertyId/widgetId' turns on live chat (your own hosting only)
+if(CONFIG.tawk){const j=document.createElement('script');j.async=true;j.src='https://embed.tawk.to/'+CONFIG.tawk;document.head.append(j)}
+// name, description, deliverables, portfolio category
+const S=[
+['AI Storytelling','Scripts built to hold attention from the first line.','Short stories|Long-form stories|Horror stories|Mystery and thriller scripts|YouTube storytelling','Storytelling'],
+['YouTube Thumbnail Design','Clear, high-impact frames that read at small sizes.','Cinematic thumbnails|Gaming thumbnails|Horror thumbnails|High-impact compositions','Thumbnails'],
+['Professional Video Editing','Pacing, sound and color shaped for each platform.','YouTube videos|Instagram reels|YouTube Shorts|Cinematic edits|Social media videos','Video Editing'],
+['AI Image Creation','Original visuals directed from your concept.','AI-generated artwork|Cinematic scenes|Character concepts|Custom visual creations','AI Artwork'],
+['Banner and Graphic Design','A consistent look across your channels.','YouTube banners|Profile pictures|Social media graphics|Promotional designs','Banners'],
+['Photo and Image Editing','Clean, natural finishing for your images.','Background removal|Image enhancement|Photo manipulation|Professional retouching','AI Artwork'],
+['AI Video Generation','Short AI videos made by our studio from your idea or script. Self-serve generation is not available yet.','Text to video|Image to video|Story scenes|Short promos','Video Editing'],
+['Logo and Brand Identity','A recognizable look for your channel or business.','Logo design|Color palette|Font pairing|Brand guide','Banners'],
+['Social Media Content','Planned posts and short videos for your pages.','Content calendar|Post designs|Short-form videos|Captions','Storytelling']];
+// Replace with real work. Add img:'data or file URL' or video:'file URL' to a project.
+const P=[['Neon Oracle','AI Artwork','A character concept in violet light.'],['The Last Door','Thumbnails','A horror thumbnail concept.'],['Midnight Cut','Video Editing','A cinematic edit concept.'],['Channel Horizon','Banners','A YouTube banner concept.'],['The Quiet Signal','Storytelling','A mystery script concept.'],['Glass Frontier','AI Artwork','A cinematic scene concept.']].map(([n,cat,d],i)=>({n,cat,d,a:i*55+'deg'}));
+// 3D-style artwork
+const C={v:'#8B5CF6',c:'#06B6D4',p:'#EC4899',a:'#F59E0B',g:'#10B981',b:'#3B82F6'};
+const defs=Object.entries(C).map(([k,c])=>`<radialGradient id='${k}' cx='.32' cy='.28' r='.85'><stop stop-color='#fff'/><stop offset='.35' stop-color='${c}'/><stop offset='1' stop-color='#1a1040'/></radialGradient>`).join('');
+const ball=(x,y,r,k)=>`<circle cx='${x}' cy='${y}' r='${r}' fill='url(#${k})'/>`;
+const path=(d,f)=>`<path d='${d}' fill='${f}'/>`;
+const box=(x,y,w,h,k)=>path(`M${x+w} ${y}l16 -12v${h}l-16 12Z`,C[k])+path(`M${x+w} ${y}l16 -12v${h}l-16 12Z`,'#0006')+path(`M${x} ${y}l16 -12h${w}l-16 12Z`,C[k])+path(`M${x} ${y}l16 -12h${w}l-16 12Z`,'#fff6')+`<rect x='${x}' y='${y}' width='${w}' height='${h}' fill='url(#${k})'/>`;
+const play=(x,y)=>path(`M${x} ${y}l34 20l-34 20Z`,'#fff');
+const ring=(x,y,k)=>`<ellipse cx='${x}' cy='${y}' rx='105' ry='28' fill='none' stroke='${C[k]}' stroke-width='9' transform='rotate(-14 ${x} ${y})'/>`;
+const A=[
+path('M60 70Q110 45 160 75V165Q110 140 60 160Z','#fff')+path('M160 75Q210 45 260 70V160Q210 140 160 165Z','#ddd6fe')+path('M60 160Q110 140 160 165Q210 140 260 160V172Q210 155 160 180Q110 155 60 172Z',C.p)+ball(250,45,24,'a')+ball(70,40,13,'c'),
+box(70,55,160,95,'p')+play(137,82)+ball(262,55,28,'a')+ball(52,160,20,'c'),
+box(75,85,155,80,'b')+path('M75 75L230 40L238 62L83 97Z','#fff')+path('M105 68l25 -6l8 22l-25 6ZM165 55l25 -6l8 22l-25 6Z','#111321')+ball(265,150,22,'p'),
+ball(160,100,62,'v')+ring(160,100,'c')+ball(62,55,20,'p')+ball(258,160,26,'a'),
+box(55,45,150,70,'c')+box(85,80,150,70,'v')+box(115,115,150,60,'p')+ball(65,160,24,'a'),
+box(75,70,160,95,'g')+box(100,48,45,22,'g')+ball(160,118,38,'b')+ball(160,118,19,'v')+ball(215,88,8,'a'),
+box(105,55,100,100,'v')+play(140,85)+ring(163,105,'a')+ball(55,55,22,'c')+ball(265,150,28,'p'),
+path('M75 45h55l32 80l32 -80h55l-65 130h-45Z','#3b1d8f')+path('M68 38h55l32 80l32 -80h55l-65 130h-45Z','url(#v)')+ball(268,150,24,'c')+ball(48,145,17,'a'),
+box(55,45,130,80,'b')+path('M80 125v30l30 -30Z',C.b)+ball(95,85,9,'c')+ball(122,85,9,'c')+ball(149,85,9,'c')+path('M230 180C150 125 195 75 230 108C265 75 310 125 230 180Z','url(#p)')
+].map((s,i)=>'data:image/svg+xml,'+encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' width='640' height='400' viewBox='0 0 320 200'>${defs}<linearGradient id='bg' x2='1' y2='1'><stop stop-color='${['#3b1d6e','#5b1747','#132f66','#2a1b5c','#0b4a55','#0d4436','#4a1d6e','#1e1b4b','#122c5c'][i]}'/><stop offset='1' stop-color='#0d0e1a'/></linearGradient><rect width='320' height='200' fill='url(#bg)'/><ellipse cx='160' cy='184' rx='100' ry='9' fill='#0007'/>${s}</svg>`));
+P.forEach(p=>p.img=A[S.findIndex(s=>s[3]==p.cat)]);
+const $=s=>document.querySelector(s),li=a=>'<ul>'+a.split('|').map(x=>'<li>'+x+'</li>').join('')+'</ul>';
+const media=p=>p.video?`<video controls src="${p.video}" style="width:100%"></video>`:p.img?`<img src="${p.img}" alt="${p.n}" style="width:100%">`:`<div class="art" style="--a:${p.a}">${p.n}</div>`;
+const card=p=>`<button class="g" data-p="${P.indexOf(p)}">${media({...p,video:''})}<h3>${p.n}</h3><p>${p.cat}, demo project</p></button>`;
+const sec=(h,b)=>`<section><h2>${h}</h2>${b}</section>`,grid=a=>`<div class="grid">${a.join('')}</div>`;
+const services=full=>sec('CREATIVE SERVICES. LIMITLESS POSSIBILITIES.',grid(S.map((s,i)=>`<div class="g"><img src="${A[i]}" alt="${s[0]} illustration" style="width:100%;border-radius:10px;margin-bottom:14px"><h3>${s[0]}</h3>${full?`<p>${s[1]}</p>`:''}${li(s[2])}${full?`<p>Example: ${P.find(p=>p.cat==s[3]).n} (demo)</p>`:''}<button class="b" data-i="${i}">Learn more</button></div>`)));
+const work=()=>sec('THE ART OF CREATIVITY.',`<div class="row" style="margin:0 0 20px">${['All Work','AI Artwork','Thumbnails','Video Editing','Banners','Storytelling'].map((c,i)=>`<button class="b${i?'':' on'}" data-f="${c}">${c}</button>`).join('')}</div><div class="grid" id="gal">${P.map(card).join('')}</div>`);
+const process=()=>sec('FROM IMAGINATION TO REALITY.','<ol><li>01. Discovery</li><li>02. Creative Planning</li><li>03. Production</li><li>04. Final Delivery</li></ol>');
+// how it works | what to send us
+const INFO=[
+'We agree on genre, tone and length, outline the plot, then write and polish the script.|Your idea, preferred genre, length and audience.',
+'We study your video topic and design a frame with a clear focal point and readable text.|Video title, your photos or screenshots, and styles you like.',
+'We cut for pace, add captions, music and color correction, then revise with your feedback.|Raw footage, target platform, length and a reference video.',
+'We turn your concept into prompts, generate options and refine the chosen image.|A description of the scene, mood, colors and image size.',
+'We design graphics sized for each platform so your channel looks consistent.|Channel name, text, logo and preferred colors.',
+'We remove distractions, fix light and color and retouch while keeping a natural look.|Original high-resolution photos and the changes you want.',
+'We plan the scenes, generate short clips and edit them into one video.|A script or idea, length, style and any reference images.',
+'We explore directions, refine one logo and set your colors and fonts.|Business name, what you do, audience and brands you like.',
+'We plan topics for the month, then design posts and short videos.|Your page links, goals and how often you want to post.'];
+const PLANS=[['Standard',2,[1,4,5]],['Medium',5,[1,4,5,0,3]],['Pro',10,[1,4,5,0,3,2,8]],['Pro Plus',20,[0,1,2,3,4,5,6,7,8]]];
+const subs=()=>sec('Monthly subscriptions',grid(PLANS.map(([n,c,v])=>`<div class="g"><h3>${n}</h3><h2 style="margin:0">$${c}<small style="font-size:15px"> / month</small></h2><p>${v.length==S.length?'All services':v.length+' of '+S.length+' services'}</p><ul>${v.map(i=>'<li>'+S[i][0]+'</li>').join('')}</ul><a class="b" href="#checkout" data-n="${n}">Choose ${n}</a></div>`))+'<p style="margin-top:16px">Monthly quantities are confirmed by email before you pay.</p>');
+const pricing=()=>subs()+sec('One-off project',`<p>Need a single piece of work? We’ll quote it for you.</p><div class="row"><a class="b" href="#contact">Request a Quote</a></div>`);
+const cta=()=>sec('YOUR VISION. OUR CREATIVITY. ONE MASTERPIECE.','<p>Have an idea? Let Veylora Studio bring it to life.</p><div class="row"><a class="b" href="#contact">Start Your Project</a></div>');
+const pages={
+home:()=>`<section class="hero"><div><h1>VEYLORA<br>STUDIO</h1><h2>WE TURN YOUR IDEAS INTO DIGITAL MASTERPIECES.</h2><p>From captivating AI-generated stories to cinematic video editing, stunning thumbnails, and professional visual designs — Veylora Studio transforms your imagination into reality.</p><div class="row"><a class="b on" href="#portfolio">Explore Our Work</a><a class="b" href="#contact">Start a Project</a></div></div><div class="g">${media(P[0])}${li('AI-generated artwork|Cinematic video editing|YouTube thumbnails|Graphic design|Creative storytelling')}</div></section>`+services()+work()+sec('WHY VEYLORA STUDIO?',grid(['Creativity Without Limits.','AI-Powered Innovation.','Attention to Every Detail.','Quality Without Compromise.'].map(x=>`<div class="g"><h3>${x}</h3></div>`)))+process()+pricing()+cta(),
+services:()=>services(true),portfolio:work,
+about:()=>sec('BEYOND CREATIVITY. BEYOND LIMITS.','<p>Veylora Studio is an AI-powered digital creative studio for storytelling, content, video editing, thumbnails, graphic design and AI visuals.</p><p>Our mission is to transform ordinary ideas into extraordinary digital experiences through creativity, technology and professional execution. Every project is planned, produced and checked with care.</p>')+process()+cta(),
+pricing,
+subscriptions:()=>subs(),
+contact:()=>sec('Order a service',`<p>Fill in your details, then send the prepared order to <b>${CONFIG.email}</b>.</p><p>Your details are only used to prepare this order. Never include passwords or card numbers.</p><form class="g" id="f" style="max-width:640px"><label>Full Name<input name="Name" required></label><label>Email Address<input type="email" name="Email" required></label><label>Phone or WhatsApp (Optional)<input type="tel" name="Phone"></label><label>Country<select name="Country" autocomplete="country-name"><option value="">Choose your country</option>${countries()}</select></label><label>Service Required<select name="Service">${S.map(s=>`<option>${s[0]}</option>`).join('')}</select></label><label>Plan (Optional)<select name="Plan"><option value="">No plan, one-off order</option>${PLANS.map(x=>`<option value="${x[0]}">${x[0]}, $${x[1]} a month</option>`).join('')}</select></label><label>Project Description<textarea name="Project" rows="5" required minlength="20"></textarea></label><label>Budget (Optional)<input name="Budget"></label><label>Deadline (Optional)<input type="date" name="Deadline"></label><button class="b">Prepare my order</button><div id="out" role="status"></div></form>`)};
+// Paste each plan's subscription checkout link from your payment provider (https://...).
+const PAY={Standard:'',Medium:'',Pro:'','Pro Plus':''};
+pages.checkout=()=>{const q=PLANS.find(x=>x[0]==plan);if(!q)return subs();const[n,c,v]=q;return sec('Checkout: '+n,`<div class="g" style="max-width:640px"><h2>$${c} / month</h2><ul>${v.map(i=>'<li>'+S[i][0]+'</li>').join('')}</ul>${PAY[n]?`<p>You enter your card on our payment provider’s secure page. It renews monthly until you cancel.</p><a class="b on" target="_blank" rel="noopener" href="${PAY[n]}">Pay by card</a>`:`<p>Card payment is not open yet. Nothing will be charged. You can send us your order by email.</p><a class="b on" href="#contact" data-n="${n}">Order by email</a>`}</div>`)};
+function countries(){let d;try{d=new Intl.DisplayNames(['en'],{type:'region'})}catch{}return 'AD AE AF AG AI AL AM AO AQ AR AS AT AU AW AX AZ BA BB BD BE BF BG BH BI BJ BL BM BN BO BQ BR BS BT BV BW BY BZ CA CC CD CF CG CH CI CK CL CM CN CO CR CU CV CW CX CY CZ DE DJ DK DM DO DZ EC EE EG EH ER ES ET FI FJ FK FM FO FR GA GB GD GE GF GG GH GI GL GM GN GP GQ GR GS GT GU GW GY HK HM HN HR HT HU ID IE IL IM IN IO IQ IR IS IT JE JM JO JP KE KG KH KI KM KN KP KR KW KY KZ LA LB LC LI LK LR LS LT LU LV LY MA MC MD ME MF MG MH MK ML MM MN MO MP MQ MR MS MT MU MV MW MX MY MZ NA NC NE NF NG NI NL NO NP NR NU NZ OM PA PE PF PG PH PK PL PM PN PR PS PT PW PY QA RE RO RS RU RW SA SB SC SD SE SG SH SI SJ SK SL SM SN SO SR SS ST SV SX SY SZ TC TD TF TG TH TJ TK TL TM TN TO TR TT TV TW TZ UA UG UM US UY UZ VA VC VE VG VI VN VU WF WS YE YT ZA ZM ZW'.split(' ').map(c=>d?d.of(c):c).sort().map(n=>'<option>'+n+'</option>').join('')}
+const L={'':'Language',ur:'اردو',ar:'العربية',hi:'हिन्दी',bn:'বাংলা','zh-CN':'中文',es:'Español',fr:'Français',de:'Deutsch',pt:'Português',ru:'Русский',ja:'日本語',ko:'한국어',tr:'Türkçe',id:'Indonesia',fa:'فارسی',it:'Italiano'};
+$('#lang').innerHTML=Object.entries(L).map(([k,v])=>`<option value="${k}">${v}</option>`).join('');
+$('#lang').onchange=e=>{if(e.target.value)location.href='https://translate.google.com/translate?sl=en&tl='+e.target.value+'&u='+encodeURIComponent(location.href)};
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+let pick=0,plan='';
+function show(){const k=location.hash.slice(1),r=Object.hasOwn(pages,k)?k:'home';$('#app').innerHTML=pages[r]();$('#nav').innerHTML=Object.keys(pages).filter(x=>x!='checkout').map(x=>`<a href="#${x}" ${x==r?'aria-current="page"':''}>${x[0].toUpperCase()+x.slice(1)}</a>`).join('');if(r=='contact'){$('[name=Service]').selectedIndex=pick;$('[name=Plan]').value=plan}scrollTo(0,0)}
+addEventListener('hashchange',show);
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p],[data-f],[data-s],[data-x],[data-copy],[data-i],[data-n]');if(!t)return;const d=t.dataset;
+if(d.s){pick=+d.s;plan=''}if(d.n)plan=d.n;
+if(d.i){const i=+d.i,x=S[i],[how,send]=INFO[i].split('|');$('#dlg').innerHTML=`<img src="${A[i]}" alt="" style="width:100%;max-height:300px;object-fit:cover;border-radius:10px"><h3>${x[0]}</h3><p>${x[1]}</p><h3>What you get</h3>${li(x[2])}<h3>How it works</h3><p>${how}</p><h3>What to send us</h3><p>${send}</p><p>In plans: ${PLANS.filter(q=>q[2].includes(i)).map(q=>q[0]).join(', ')}</p><a class="b on" href="#contact" data-s="${i}" data-x="1">Order this service</a> <button class="b" data-x="1">Close</button>`;$('#dlg').showModal()}
+if(d.p){const p=P[d.p];$('#dlg').innerHTML=`${media(p)}<h3>${p.n}</h3><p>${p.cat}. ${p.d} Demo content.</p><button class="b" data-x="1">Close</button> <button class="b" data-x="full">Full screen</button>`;$('#dlg').showModal()}
+if(d.x=='full')$('#dlg').firstElementChild.requestFullscreen?.();else if(d.x)$('#dlg').close();
+if(d.f){document.querySelectorAll('[data-f]').forEach(b=>b.classList.toggle('on',b==t));$('#gal').innerHTML=P.filter(p=>d.f=='All Work'||p.cat==d.f).map(card).join('')}
+if(d.copy){const a=$('#msg');a.select();navigator.clipboard?.writeText(a.value).then(()=>t.textContent='Copied',()=>t.textContent='Select and copy the text')}});
+document.addEventListener('submit',e=>{e.preventDefault();const m=[...new FormData(e.target)].filter(x=>x[1]).map(x=>x.join(': ')).join('\n'),q=encodeURIComponent(m);
+$('#out').innerHTML=`<p>Your order has <b>not been sent yet</b>. Open Gmail or your email app below and press Send, or copy the text and email it to ${CONFIG.email}.</p><p><a class="b on" target="_blank" rel="noopener" href="https://mail.google.com/mail/?view=cm&to=${CONFIG.email}&su=Veylora%20Studio%20order&body=${q}">Open in Gmail</a></p><textarea id="msg" rows="6" readonly></textarea><button type="button" class="b" data-copy="1">Copy order</button> ${CONFIG.email?`<a class="b" href="mailto:${CONFIG.email}?body=${q}">Open email</a>`:''} ${CONFIG.whatsapp?`<a class="b" target="_blank" rel="noopener" href="https://wa.me/${CONFIG.whatsapp}?text=${q}">Open WhatsApp</a>`:''}`;$('#msg').value=m});
+$('#soc').innerHTML=Object.entries(CONFIG).filter(x=>x[1]&&x[0]!='tawk').map(([k,v])=>`<a href="${k=='email'?'mailto:'+v:k=='whatsapp'?'https://wa.me/'+v:v}">${k}</a>`).join(' | ')||'Contact and social links coming soon.';
+
+// Upload files with these names beside index.html; they replace the drawings.
+const NAMES=['long-stories','thumbnail','video-editing','ai-art','banner','photo-editing','ai-video','logo','social-media'];
+const seen={},probe=f=>seen[f]||(seen[f]=new Promise(r=>{const i=new Image;i.onload=()=>r(f);i.onerror=()=>r('');i.src=f}));
+async function swap(img){if(img.dataset.done)return;img.dataset.done=1;img.decoding='async';
+const n=P.findIndex(p=>p.n==img.alt),a=A.indexOf(img.getAttribute('src')),names=[];
+if(img.closest('.hero'))names.push('hero');if(n>=0)names.push('work'+(n+1));if(a>=0)names.push(NAMES[a]);
+for(const b of names)for(const x of ['jpg','png','webp','jpeg']){const f=await probe(b+'.'+x);if(f){img.src=f;img.style.aspectRatio='16/10';img.style.objectFit='cover';return}}}
+const io='IntersectionObserver' in window&&new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);swap(e.target)}}),{rootMargin:'200px'});
+const scan=()=>document.querySelectorAll('img').forEach(i=>io?io.observe(i):swap(i));
+new MutationObserver(scan).observe(document.body,{childList:true,subtree:true});
+document.addEventListener('click',e=>{const t=e.target.closest('[data-p]');if(!t)return;const v=document.createElement('video');v.controls=v.playsInline=true;v.preload='metadata';v.style.width='100%';v.onloadedmetadata=()=>$('#dlg').firstElementChild?.replaceWith(v);v.src='work'+(+t.dataset.p+1)+'.mp4'});
+show();scan();
+</script></body></html>
